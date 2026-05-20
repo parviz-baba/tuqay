@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "id": "seed-intro",
+      "title": "Fitoterapiya – təbiətin bilik bazası",
+      "excerpt": "İnsanlıq tarix boyu bitkilərdən istifadə edib. Fitoterapiya dərman bitkiləri və aktiv maddələr haqqında informasiya sahəsidir.",
+      "body": "İnsanlıq tarix boyu sağlamlığını qorumaq üçün təbiətə müraciət etmişdir. Fitoterapiya dərman bitkilərinin və aktiv maddələrinin öyrənilməsi ilə məşğuldur.\n\nBu tətbiqdə bitki ensiklopediyası, qarışımlar və patoloji mövzular yalnız məlumat xarakteri daşıyır.",
+      "createdAt": 1700000000000,
+      "updatedAt": 1700000000000
+    },
+    {
+      "id": "seed-bioactive",
+      "title": "Bitkilərdə bioloji aktiv maddələr",
+      "excerpt": "Flavonoidlər, alkaloidlər, efir yağları və saponinlər – bitkinin müxtəlif hissələrində toplanır.",
+      "body": "Flavonoidlər, alkaloidlər, saponinlər, efir yağları və taninlər kimi maddələr bitkinin yarpaq, kök və çiçəyində fərqli konsentrasiyada olur.\n\nEnsiklopediyada hər bitki üçün əsas maddələr siyahıya alınıb; qarışıq hazırlayarkən bu siyahılara baxmaq faydalıdır.",
+      "createdAt": 1700000001000,
+      "updatedAt": 1700000001000
+    },
+    {
+      "id": "seed-safety",
+      "title": "Təhlükəsizlik və məsuliyyət",
+      "excerpt": "Dozaj, allergiya və dərmanlarla qarşılıqlı təsir hər zaman nəzərə alınmalıdır.",
+      "body": "Dozaj, əks təsirlər, dərmanlarla qarşılıqlı təsir və allergiya riski hər zaman yoxlanılmalıdır.\n\nBu platformada paylaşılan mətnlər tibbi məsləhət deyil. Diaqnoz və müalicə üçün həkimə müraciət edin.",
+      "createdAt": 1700000002000,
+      "updatedAt": 1700000002000
+    }
+  ]
+}
